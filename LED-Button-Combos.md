@@ -6,10 +6,10 @@ Each of these combos consists of two buttons pressed simultaneously and held for
 The first of the two is the bottom left button.
 The second is the:
 - bottom right (level 5),
-- bottom right - 1 (level 4),
-- bottom right - 2 (level 3), 
-- bottom right - 3 (level 2), 
-- bottom right - 4 (level 1)
+- bottom right-1 (level 4),
+- bottom right-2 (level 3), 
+- bottom right-3 (level 2), 
+- bottom right-4 (level 1)
 
 
 ## Undo
