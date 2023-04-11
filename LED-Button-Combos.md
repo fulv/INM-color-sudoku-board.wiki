@@ -29,4 +29,4 @@ Press the bottom left button and one of the following buttons simultaneously for
 - top left+1 - medium speed:  1 move every 10 seconds
 - top left+2 - high speed:  1 move every second
 
-When auto-play completes the board, it stays lit in its final position for 1 minute, then auto-play starts again.
+When auto-play completes the board, it stays lit in its final position for 1 minute, then auto-play starts over again.
